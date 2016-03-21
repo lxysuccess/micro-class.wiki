@@ -156,6 +156,19 @@ Welcome to the micro-class wiki!
 |-->|exerciseTime|习题出现时间|
 |-->|itemResourceId|习题资源ID|
 
+#### 10、请求小贴士 /api/v1/course/tips
+|key|说明||
+|---|---|---|
+|itemResourceId|元素资源ID|
+|token|令牌(非必须)|
+
+#### 响应
+|key|说明||
+|---|---|---|
+|data|json的数组||
+|-->|isAllowed|是否有权限使用该资源：是：true,否：false|
+|-->|msg|提示|
+
 
 ## 二、全部课程
 #### 1、请求分类信息 /api/v1/course/classify/list
@@ -201,4 +214,3 @@ Welcome to the micro-class wiki!
 |-->|teacherName(教师名字)|
 |-->|clickCount(点击次数)|
 |-->|price(售价，免费时为0)|
-

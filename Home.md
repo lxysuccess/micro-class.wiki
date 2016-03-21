@@ -168,49 +168,5 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|isAllowed|是否有权限使用该资源：是：true,否：false|
 |-->|msg|提示|
+|-->|content|贴士内容|
 
-
-## 二、全部课程
-#### 1、请求分类信息 /api/v1/course/classify/list
-|key|说明||
-|---|---|---|
-|无|||
-#### 响应
-|key|说明||
-|---|---|---|
-|data|json数组||
-|-->|allCourseCount|所有课程统计|
-|-->|list|分类信息列表|
-||-->|title(分类标题)|
-||-->|introduction(分类介绍)|
-||-->|classifyPicPath(分类介绍图片地址)|
-
-#### 2、请求某分类课程 /api/v1/course/listByClassify
-|key|说明||
-|---|---|---|
-|classifyId|类型ID||
-#### 响应
-|key|说明||
-|---|---|---|
-|data|json的数组||
-|-->|title(课程标题)|
-|-->|courseId(课程ID)|
-|-->|coursePicPath(课程介绍图片地址)|
-|-->|teacherName(教师名字)|
-|-->|clickCount(点击次数)|
-|-->|price(售价，免费时为0)|
-
-#### 2、请求某分类课程 /api/v1/course/listByClassify
-|key|说明||
-|---|---|---|
-|classifyId|类型ID||
-#### 响应
-|key|说明||
-|---|---|---|
-|data|json的数组||
-|-->|title(课程标题)|
-|-->|courseId(课程ID)|
-|-->|coursePicPath(课程介绍图片地址)|
-|-->|teacherName(教师名字)|
-|-->|clickCount(点击次数)|
-|-->|price(售价，免费时为0)|

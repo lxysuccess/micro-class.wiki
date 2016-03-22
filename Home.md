@@ -3,7 +3,7 @@ Welcome to the micro-class wiki!
 请求参数为JSON形式，http报文头中加上 Content-Type:application/json，无参数为GET，有参数为POST
 
 ## 一、首页
-#### 1、获取轮播图片请求 /api/v1/course/slide/list
+#### 1、获取轮播图片请求 /api/v1/course/slide/list   （已完成）
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|

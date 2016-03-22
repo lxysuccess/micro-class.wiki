@@ -78,7 +78,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |data|json的数组||
-|-->|isSubscribe（是否订阅了该课程：是：true，否：false）|
+|-->|isSubscribe（是否订阅了该课程：是：1，否：0）|
 |-->|title(课程标题)|
 |-->|courseId(课程ID)||
 |-->|coursePicPath(课程介绍图片地址)|
@@ -118,7 +118,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |data|json的数组||
-|-->|isAllowed|是否有权限使用该资源：是：true,否：false|
+|-->|isAllowed|是否有权限使用该资源：是：1,否：0|
 |-->|msg|提示|
 |-->|title|题目内容|
 |-->|choiceA|A选项|
@@ -151,7 +151,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |data|json的数组||
-|-->|isAllowed|是否有权限使用该资源：是：true,否：false|
+|-->|isAllowed|是否有权限使用该资源：是：1,否：0|
 |-->|msg|提示|
 |-->|videoUrl|视频URL|
 |-->|exerciseTime|习题出现时间|
@@ -167,7 +167,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |data|json的数组||
-|-->|isAllowed|是否有权限使用该资源：是：true,否：false|
+|-->|isAllowed|是否有权限使用该资源：是：1,否：0|
 |-->|msg|提示|
 |-->|content|贴士内容|
 
@@ -202,3 +202,16 @@ Welcome to the micro-class wiki!
 ||-->|commentId|评论ID|
 ||-->|content|评论内容|
 ||-->|publishTime|发表时间|
+
+#### 13、发表评论 /api/v1/comment/publish
+|key|说明||
+|---|---|---|
+|content|评论内容|
+|token|令牌(非必须)|
+
+#### 响应
+|key|说明||
+|---|---|---|
+|data|json的数组||
+|-->|status|发表是否成功：是：1,否：0|
+|-->|msg|提示|

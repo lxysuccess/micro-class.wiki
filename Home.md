@@ -68,7 +68,7 @@ Welcome to the micro-class wiki!
 |-->|clickCount(点击次数)|
 |-->|price(售价，免费时为0)|
 
-#### 5、请求课程详情信息 /api/v1/course/detail
+#### 5、请求课程详情信息 /api/v1/course/detail   （已完成）
 |key|说明|
 |---|---|
 |courseId|课程ID|

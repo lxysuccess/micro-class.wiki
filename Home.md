@@ -7,7 +7,7 @@ Welcome to the micro-class wiki!
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|
-|token|令牌(非必须)|
+|X-YZMC-LogonX-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -34,7 +34,7 @@ Welcome to the micro-class wiki!
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|
-|token|令牌(非必须)|
+|X-YZMC-LogonX-YZMC-LogonToken|令牌(非必须)|
 |page|页码|
 |size|一页的数量|
 
@@ -54,7 +54,7 @@ Welcome to the micro-class wiki!
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 |page|页码|
 |size|一页的数量|
 
@@ -77,7 +77,7 @@ Welcome to the micro-class wiki!
 |keyWord|发送搜索关键词|
 |page|请求列表的页码|
 |size|一页的内容数量|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -94,7 +94,7 @@ Welcome to the micro-class wiki!
 |key|说明|
 |---|---|
 |courseId|课程ID|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -116,7 +116,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |courseId|课程ID|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -134,7 +134,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -142,7 +142,7 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|isAllowed|是否有权限使用该资源：是：1,否：0|
 |-->|msg|提示|
-|-->|question|题目内容|
+|-->|title|题目内容|
 |-->|choiceA|A选项|
 |-->|choiceB|B选项|
 |-->|choiceC|C选项|
@@ -155,7 +155,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
-|token|令牌|
+|X-YZMC-LogonToken|令牌|
 |userChoice|用户选择的答案|
 |isTrue|用户是否答对|
 
@@ -167,7 +167,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -183,7 +183,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -197,7 +197,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |courseId|课程ID|
-|token|令牌|
+|X-YZMC-LogonToken|令牌|
 
 #### 响应
 |key|说明||
@@ -209,7 +209,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
-|token|令牌（可选）|
+|X-YZMC-LogonToken|令牌（可选）|
 |page|页码|
 |size|一页评论的数量|
 
@@ -229,7 +229,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |content|评论内容|
-|token|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||

@@ -30,17 +30,18 @@ Welcome to the micro-class wiki!
 ||-->|courseId(课程ID)|
 ||-->|coursePicPath(课程介绍图片地址)|
 
-#### 3、排行榜列表 /api/v1/course/rankingList
+#### 3-1、免费排行榜列表 /api/v1/course/freeRankingList
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|
 |token|令牌(非必须)|
+|page|页码|
+|size|一页的数量|
 
 #### 响应
 |key|说明||
 |---|---|---|
 |data|json的数组||
-|-->|type（列表类型，free：免费；hot：人气）|
 |-->|order(排名)|
 |-->|title(课程标题)|
 |-->|courseId(课程ID)|
@@ -48,6 +49,27 @@ Welcome to the micro-class wiki!
 |-->|teacherName(教师名字)|
 |-->|clickCount(点击次数)|
 |-->|price(售价，免费时为0)|
+
+#### 3-2、人气排行榜列表 /api/v1/course/hotRankingList
+|key|说明|
+|---|---|
+|deviceId|发送请求的设备id（非必须）|
+|token|令牌(非必须)|
+|page|页码|
+|size|一页的数量|
+
+#### 响应
+|key|说明||
+|---|---|---|
+|data|json的数组||
+|-->|order(排名)|
+|-->|title(课程标题)|
+|-->|courseId(课程ID)|
+|-->|coursePicPath(课程介绍图片地址)|
+|-->|teacherName(教师名字)|
+|-->|clickCount(点击次数)|
+|-->|price(售价，免费时为0)|
+
 
 #### 4、搜索 /api/v1/course/search
 |key|说明|

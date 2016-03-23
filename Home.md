@@ -142,7 +142,7 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|isAllowed|是否有权限使用该资源：是：1,否：0|
 |-->|msg|提示|
-|-->|title|题目内容|
+|-->|question|题目内容|
 |-->|choiceA|A选项|
 |-->|choiceB|B选项|
 |-->|choiceC|C选项|

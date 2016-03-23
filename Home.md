@@ -179,7 +179,7 @@ Welcome to the micro-class wiki!
 |-->|exerciseTime|习题出现时间|
 |-->|itemResourceId|习题资源ID|
 
-#### 10、请求小贴士 /api/v1/course/tips
+#### 10、请求小贴士 /api/v1/course/tips  （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|

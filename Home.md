@@ -130,7 +130,7 @@ Welcome to the micro-class wiki!
 ||-->|itemResourceId(元素资源ID)|
 ||-->|specialSign(特殊标示：新添加：1，重点掌握：2，难点：3)|
 
-#### 7、请求练习 /api/v1/exercise
+#### 7、请求练习 /api/v1/exercise (已完成)
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|

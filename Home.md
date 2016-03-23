@@ -155,7 +155,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
-|token|令牌(非必须)|
+|token|令牌|
 |userChoice|用户选择的答案|
 |isTrue|用户是否答对|
 

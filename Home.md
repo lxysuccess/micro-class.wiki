@@ -126,7 +126,7 @@ Welcome to the micro-class wiki!
 |-->|resourceList|对应章节的资源列表|
 ||-->|order(资源顺序)|
 ||-->|type(资源类型：视频：1，小贴士：2，练习：3)|
-||-->|teacherName(教师名字)|
+||-->|title(资源名称)|
 ||-->|itemResourceId(元素资源ID)|
 ||-->|specialSign(特殊标示：新添加：1，重点掌握：2，难点：3)|
 

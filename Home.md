@@ -7,7 +7,7 @@ Welcome to the micro-class wiki!
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|
-|X-YZMC-LogonX-YZMC-LogonToken|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 
 #### 响应
 |key|说明||
@@ -34,7 +34,7 @@ Welcome to the micro-class wiki!
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|
-|X-YZMC-LogonX-YZMC-LogonToken|令牌(非必须)|
+|X-YZMC-LogonToken|令牌(非必须)|
 |page|页码|
 |size|一页的数量|
 

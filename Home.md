@@ -1,11 +1,9 @@
 Welcome to the micro-class wiki!
 # 接口文档
 请求参数为JSON形式，http报文头中加上 Content-Type:application/json，无参数为GET，有参数为POST
-返回参数中默认包含
-|key|value||
-|---|---|---|
-|-->|status|此次请求（操作）是否成功：是：1,否：0|
-|-->|msg|提示信息|
+#####Tips：返回参数中默认包含
+-->status（此次请求（操作）是否成功：是：1,否：0）
+-->msg（提示信息）
 
 ## 一、首页
 #### 1、获取轮播图片请求 /api/v1/course/slide/list   （已完成）

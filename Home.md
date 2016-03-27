@@ -178,7 +178,7 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|isAllowed|是否有权限使用该资源：是：1,否：0|
 |-->|msg|提示|
-|-->|videoUrl|视频URL|
+|-->|videoId|polyv视频Id|
 |-->|exerciseTime|习题出现时间|
 |-->|itemResourceId|习题资源ID|
 

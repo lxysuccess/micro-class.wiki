@@ -224,7 +224,7 @@ Welcome to the micro-class wiki!
 |-->|score|评分|
 |-->|listData|评论列表|
 ||-->|userId|用户ID|
-||-->|username|评论用户名|
+||-->|nickname|评论用户名|
 ||-->|commentId|评论ID|
 ||-->|content|评论内容|
 ||-->|publishTime|发表时间|

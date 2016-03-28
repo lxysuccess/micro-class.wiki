@@ -231,8 +231,9 @@ Welcome to the micro-class wiki!
 #### 13、发表评论 /api/v1/comment/publish
 |key|说明||
 |---|---|---|
+|itemResourceId|评论资源对象ID|
 |content|评论内容|
-|X-YZMC-LogonToken|令牌(非必须)|
+|X-YZMC-LogonToken|令牌|
 
 #### 响应
 |key|说明||

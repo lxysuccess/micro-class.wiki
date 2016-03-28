@@ -166,7 +166,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 
-#### 9、请求视频播放 /api/v1/video
+#### 9、请求视频播放 /api/v1/video  （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|

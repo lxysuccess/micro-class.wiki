@@ -19,7 +19,7 @@ Welcome to the micro-class wiki!
 |-->|courseId|课程ID|
 |-->|slidePicPath|轮播图片地址|
 
-#### 2、首页推荐视频 /api/v1/course/{courseType}Recommend    courseType=free、hot
+#### 2、首页推荐视频 /api/v1/course/{courseType}Recommend    courseType=freeLasted()、chargeLasted()
 |key|说明|
 |---|---|
 |无||
@@ -27,7 +27,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |data|json的数组（只返回4个课程数据）||
-|-->|recommendTitle|该栏目标题（如：免费好课，人气好课）|
+|-->|recommendTitle|该栏目标题（如：免费最新，收费最新）|
 |-->|list|数据列表|
 ||-->|title(课程标题)|
 ||-->|courseId(课程ID)|
@@ -51,9 +51,8 @@ Welcome to the micro-class wiki!
 |-->|coursePicPath(课程介绍图片地址)|
 |-->|teacherName(教师名字)|
 |-->|clickCount(点击次数)|
-|-->|price(售价，免费时为0)|
 
-#### 3-2、人气排行榜列表 /api/v1/course/hotRankingList
+#### 3-2、收费排行榜列表 /api/v1/course/chargeRankingList
 |key|说明|
 |---|---|
 |deviceId|发送请求的设备id（非必须）|

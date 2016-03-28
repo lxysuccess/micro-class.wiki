@@ -242,3 +242,30 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|status|发表是否成功：是：1,否：0|
 |-->|msg|提示|
+
+#### 14、评分 /api/v1/comment/score/marking
+|key|说明||
+|---|---|---|
+|itemResourceId|评分资源对象ID|
+|X-YZMC-LogonToken|令牌|
+|score|评分|
+
+#### 响应
+|key|说明||
+|---|---|---|
+|data|json的数组||
+|-->|status|发表是否成功：是：1,否：0|
+|-->|msg|提示|
+
+#### 15、获取平均评分 /api/v1/comment/score/average
+|key|说明||
+|---|---|---|
+|itemResourceId|评分资源对象ID|
+
+#### 响应
+|key|说明||
+|---|---|---|
+|data|json的数组||
+|-->|status|发表是否成功：是：1,否：0|
+|-->|msg|提示|
+|-->|score|分数|

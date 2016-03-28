@@ -270,4 +270,4 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|status|是否成功：是：1,否：0|
 |-->|msg|提示|
-|-->|score|分数|
+|-->|score|分数(如果未评价就返回“0”)|

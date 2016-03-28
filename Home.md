@@ -209,7 +209,7 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|msg|提示|
 
-#### 12、评论列表 /api/v1/comment/list
+#### 12、评论列表 /api/v1/comment/list   （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
@@ -222,14 +222,14 @@ Welcome to the micro-class wiki!
 |---|---|---|
 |data|json的数组||
 |-->|score|评分|
-|-->|list|评论列表|
+|-->|listData|评论列表|
 ||-->|userId|用户ID|
 ||-->|username|评论用户名|
 ||-->|commentId|评论ID|
 ||-->|content|评论内容|
 ||-->|publishTime|发表时间|
 
-#### 13、发表评论 /api/v1/comment/publish
+#### 13、发表评论 /api/v1/comment/publish  （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|评论资源对象ID|

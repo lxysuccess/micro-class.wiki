@@ -234,6 +234,7 @@ Welcome to the micro-class wiki!
 |itemResourceId|评论资源对象ID|
 |content|评论内容|
 |X-YZMC-LogonToken|令牌|
+|score|评分|
 
 #### 响应
 |key|说明||

@@ -181,6 +181,7 @@ Welcome to the micro-class wiki!
 |-->|videoId|polyv视频Id|
 |-->|exerciseTime|习题出现时间|
 |-->|itemResourceId|习题资源ID|
+|-->|score|该视频获得的用户平均分|
 
 #### 10、请求小贴士 /api/v1/course/tips  （已完成）
 |key|说明||
@@ -257,20 +258,7 @@ Welcome to the micro-class wiki!
 |-->|status|发表是否成功：是：1,否：0|
 |-->|msg|提示|
 
-#### 15、获取平均评分 /api/v1/comment/score/average
-|key|说明||
-|---|---|---|
-|itemResourceId|评分资源对象ID|
-
-#### 响应
-|key|说明||
-|---|---|---|
-|data|json的数组||
-|-->|status|是否成功：是：1,否：0|
-|-->|msg|提示|
-|-->|score|分数|
-
-#### 16、获取用户个人评分 /api/v1/comment/score/personal
+#### 15、获取用户个人评分 /api/v1/comment/score/personal
 |key|说明||
 |---|---|---|
 |itemResourceId|评分资源对象ID|

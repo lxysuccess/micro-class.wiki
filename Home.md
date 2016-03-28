@@ -74,7 +74,7 @@ Welcome to the micro-class wiki!
 |-->|price(售价，免费时为0)|
 
 
-#### 4、搜索 /api/v1/course/search
+#### 4、搜索 /api/v1/course/search （已完成）
 |key|说明|
 |---|---|
 |keyWord|发送搜索关键词|

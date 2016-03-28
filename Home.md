@@ -244,7 +244,7 @@ Welcome to the micro-class wiki!
 |-->|status|发表是否成功：是：1,否：0|
 |-->|msg|提示|
 
-#### 14、评分 /api/v1/comment/score/marking
+#### 14、评分 /api/v1/comment/score/marking  （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|评分资源对象ID|
@@ -258,7 +258,7 @@ Welcome to the micro-class wiki!
 |-->|status|发表是否成功：是：1,否：0|
 |-->|msg|提示|
 
-#### 15、获取用户个人评分 /api/v1/comment/score/personal
+#### 15、获取用户个人评分 /api/v1/comment/score/personal   （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|评分资源对象ID|

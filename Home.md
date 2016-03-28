@@ -248,6 +248,7 @@ Welcome to the micro-class wiki!
 |---|---|---|
 |itemResourceId|评分资源对象ID|
 |X-YZMC-LogonToken|令牌|
+|score|分数|
 
 #### 响应
 |key|说明||

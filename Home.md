@@ -194,8 +194,8 @@ Welcome to the micro-class wiki!
 #### 响应
 |key|说明||
 |---|---|---|---|
-|data|json的数组||
-|-->|listData|list数据|
+|data|json的数组|||
+|-->|listData|list数据||
 ||-->|time|视频时间|
 ||-->|subtitle|对应语句|
 

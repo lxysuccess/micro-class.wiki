@@ -165,7 +165,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 
-#### 9、请求视频播放 /api/v1/video  （已完成）
+#### 9-1、请求视频播放 /api/v1/video  （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|
@@ -181,6 +181,23 @@ Welcome to the micro-class wiki!
 |-->|exerciseTime|习题出现时间|
 |-->|itemResourceId|习题资源ID|
 |-->|score|该视频获得的用户平均分|
+
+#### 9-2、请求视频字幕 /api/v1/video/subtitle/list  （已完成）
+|key|说明||
+|---|---|---|
+|itemResourceId|元素资源ID|
+|X-YZMC-LogonToken|令牌(非必须)|
+|keyWord|搜索关键词|
+|page|开始页|
+|size|每页长度|
+
+#### 响应
+|key|说明||
+|---|---|---|
+|data|json的数组||
+|-->|listData|list数据|
+||-->|time|视频时间|
+||-->|subtitle|对应语句|
 
 #### 10、请求小贴士 /api/v1/course/tips  （已完成）
 |key|说明||

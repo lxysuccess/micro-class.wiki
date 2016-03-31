@@ -299,7 +299,7 @@ Welcome to the micro-class wiki!
 |key|说明||
 |---|---|---|
 |data|json的数组||
-|-->|status|是否成功：是：1,否：0|
+|-->|status|是否成功：是：1,否：0,token问题：2（msg可能为:您尚未登录；您尚未购买该课程；）|
 |-->|msg|提示|
 |-->|courseId|扫描资源所在的课程ID|
 |-->|type|所扫描资源类型，EXERCISE，TEXT，VIDEO|

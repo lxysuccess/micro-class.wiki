@@ -287,3 +287,20 @@ Welcome to the micro-class wiki!
 |-->|status|是否成功：是：1,否：0|
 |-->|msg|提示|
 |-->|score|分数(如果未评价就返回“0”)|
+
+#### 16、请求解析二维码资源 /api/v1/barcode/
+|key|说明||
+|---|---|---|
+|barcode|二维码字符串|
+|X-YZMC-LogonToken|令牌|
+|identify|发送请求方标识（判断是否为信任应用）字符串暂时为：acc-study|
+
+#### 响应
+|key|说明||
+|---|---|---|
+|data|json的数组||
+|-->|status|是否成功：是：1,否：0|
+|-->|msg|提示|
+|-->|courseId|扫描资源所在的课程ID|
+|-->|type|所扫描资源类型，EXERCISE，TEXT，VIDEO|
+|-->|itemResourceId|所扫描资源ID|

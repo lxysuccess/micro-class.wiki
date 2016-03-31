@@ -182,7 +182,7 @@ Welcome to the micro-class wiki!
 |-->|itemResourceId|习题资源ID|
 |-->|score|该视频获得的用户平均分|
 
-#### 9-2、请求视频字幕 /api/v1/video/subtitle/list  （已完成）
+#### 9-2、请求视频字幕 /api/v1/course/video/subtitle/list  （已完成）
 |key|说明||
 |---|---|---|
 |itemResourceId|元素资源ID|

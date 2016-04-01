@@ -224,6 +224,7 @@ Welcome to the micro-class wiki!
 |---|---|---|
 |data|json的数组||
 |-->|msg|提示|
+|-->|status|1,0|
 
 #### 12、评论列表 /api/v1/comment/list   （已完成）
 |key|说明||

@@ -199,6 +199,23 @@ Welcome to the micro-class wiki!
 ||-->|time|视频时间|
 ||-->|subtitle|对应语句|
 
+#### 9-3、请求视频随机练习 /api/v1/course/video/randomExercise  （已完成）
+|key|说明||
+|---|---|---|
+|itemResourceId|元素资源ID（video）|
+|X-YZMC-LogonToken|令牌(非必须)|
+
+
+#### 响应
+|key|说明|||
+|---|---|---|---|
+|data|json的数组|
+|-->|count|该视频随机出现的习题数量|
+|-->|listData|list数据|
+||-->|itemResourceId|练习资源id|
+||-->|startTime|练习开始时间|
+
+
 #### 10、请求小贴士 /api/v1/course/tips  （已完成）
 |key|说明||
 |---|---|---|

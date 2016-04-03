@@ -18,6 +18,7 @@ Welcome to the micro-class wiki!
 |data|json的数组||
 |-->|courseId|课程ID|
 |-->|slidePicPath|轮播图片地址|
+|-->|isSubcribe|用户是否订阅，是1，否0|
 
 #### 2、首页推荐视频 /api/v1/course/{courseType}Recommend    courseType=freeLasted()、chargeLasted()
 |key|说明|
@@ -322,3 +323,4 @@ Welcome to the micro-class wiki!
 |-->|courseId|扫描资源所在的课程ID|
 |-->|type|所扫描资源类型，EXERCISE，TEXT，VIDEO|
 |-->|itemResourceId|所扫描资源ID|
+|-->|isSubcribe|用户是否订阅，是1，否0|

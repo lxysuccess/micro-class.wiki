@@ -23,7 +23,8 @@ Welcome to the micro-class wiki!
 #### 2、首页推荐视频 /api/v1/course/{courseType}Recommend    courseType=freeLasted()、chargeLasted()
 |key|说明|
 |---|---|
-|无||
+|page|页面|
+|size|一页的数量|
 #### 响应
 |key|说明||
 |---|---|---|

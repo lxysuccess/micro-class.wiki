@@ -116,23 +116,27 @@ Welcome to the micro-class wiki!
 |-->|courseIntroduction(课程简介)|
 
 
-#### 6、请求课程目录 /api/v1/course/catalog（已完成）
+#### 6、请求课程目录 /api/v1/course/catalog
 |key|说明||
 |---|---|---|
-|courseId|课程ID|
-|X-YZMC-LogonToken|令牌(非必须)|
+|-->|courseId|课程id|
+|-->|X-YZMC-LogonToken|令牌|
 
 #### 响应
-|key|说明||
-|---|---|---|
+|key|说明||||
+|---|---|---|---|---|
 |data|json的数组||
-|-->|chapterTitle|章节标题|
-|-->|resourceList|对应章节的资源列表|
-||-->|order(资源顺序)|
-||-->|type(资源类型：视频：VIDEO，小贴士：TEXT，练习：EXERCISE，答案：SOLUTION)|
-||-->|title(资源名称)|
-||-->|itemResourceId(元素资源ID)|
-||-->|specialSign(特殊标示：新添加：1，重点掌握：2，难点：3)|
+|-->|status|请求情况： 成功：1 失败：0|
+|-->|msg|提示|
+|-->|listData||
+||-->|chapterTitle|章节名|
+||-->|resourceList|资源信息|
+|||-->|title|资源名|
+|||-->|order|排序|
+|||-->|isView|是否学习|
+|||-->|type|资源类型|
+|||-->|itemResourceId|资源id|
+
 
 #### 7、请求练习 /api/v1/exercise (已完成)
 |key|说明||

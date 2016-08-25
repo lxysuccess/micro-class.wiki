@@ -112,6 +112,7 @@ Welcome to the micro-class wiki!
 |-->|teacherPicPath(教师照片)|
 |-->|clickCount(点击次数)|
 |-->|price(售价，免费时为0)|
+|-->|teacherTitle(教师职称)|
 |-->|teacherIntroduction(教师简介)|
 |-->|courseIntroduction(课程简介)|
 
